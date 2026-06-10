@@ -1,13 +1,17 @@
 import Hero from "../components/sections/Hero";
 import VideoGrid from "../components/sections/VideoGrid";
-import ServicesParallax from "@/components/sections/ServicesParallax";
+import Services from "@/components/sections/Services";
+import About from "../components/sections/About";
+import Contact from "../components/sections/Contact";
 
 export default function Home() {
   return (
     <main>
       <Hero />
       <VideoGrid />
-      <ServicesParallax />
+      <Services />
+      <About />
+      <Contact />
     </main>
   );
 }
