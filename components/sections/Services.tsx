@@ -30,10 +30,15 @@ export default function Services() {
 
                 <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
 
-                    <ServiceBox title="Wycinka drzew" icon="🌲" />
-                    <ServiceBox title="Prace na wysokości" icon="🪢" />
-                    <ServiceBox title="Trudne wycinki" icon="⚠️" />
-                    <ServiceBox title="Drewno kominkowe" icon="🔥" />
+                    
+                    <ServiceBox 
+                        title="Wycinka drzew" 
+                        icon="🌲" 
+                        href="#realizacje" 
+                    />
+                    <ServiceBox title="Usługowe tarcie drewna" icon="🪚" />
+                    <ServiceBox title="Usługi stolarskie oraz CNC" icon="🛠️" />
+                    <ServiceBox title="Drewno kominkowe" icon="🪵" />
 
                 </div>
 
@@ -43,18 +48,23 @@ export default function Services() {
 
 }
 
-function ServiceBox({ title, icon }: { title: string; icon: string }) {
+function ServiceBox({ title, icon, href }: { title: string; icon: string; href?: string }) {
     return (
-        <div className="
-      bg-white/10 
-      backdrop-blur 
-      p-6 
-      rounded-xl 
-      text-center 
-      hover:bg-white/20 
-      transition
-    ">
-
+        <a
+            href={href || "#"}
+            className="
+                block
+                bg-white/10 
+                backdrop-blur 
+                p-6 
+                rounded-xl 
+                text-center 
+                hover:bg-white/20 
+                transition
+                cursor-pointer
+                hover:scale-105
+            "
+        >
             <div className="text-4xl mb-3">
                 {icon}
             </div>
@@ -62,7 +72,6 @@ function ServiceBox({ title, icon }: { title: string; icon: string }) {
             <h3 className="font-semibold text-lg">
                 {title}
             </h3>
-
-        </div>
+        </a>
     );
 }
