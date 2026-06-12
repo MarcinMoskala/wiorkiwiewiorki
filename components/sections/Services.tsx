@@ -2,50 +2,50 @@
 
 import ParallaxSection from "../ui/ParallaxSection";
 
-import { useEffect, useState } from "react";
-
 export default function Services() {
-    const [offset, setOffset] = useState(0);
+  return (
+    <ParallaxSection
+      image="/paralax.jpg"
+      speed={0.3}
+      className="h-[190%] bg-center"
+    >
+      <div className="min-h-[70vh] flex flex-col justify-center px-6 max-w-6xl mx-auto">
 
-    useEffect(() => {
-        const handleScroll = () => {
-            setOffset(window.scrollY);
-        };
+        <h2 className="text-3xl md:text-4xl font-bold text-center mb-10">
+          Co robimy
+        </h2>
 
-        window.addEventListener("scroll", handleScroll);
-        return () => window.removeEventListener("scroll", handleScroll);
-    }, []);
+        <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
 
-    return (
-        <ParallaxSection
-            image="/paralax.jpg"
-            speed={0.3}
-            className=" h-[190%] bg-center"
-        >
-            <div className="h-[70vh] flex flex-col justify-center px-6 max-w-6xl mx-auto">
+          <ServiceBox 
+            title="Wycinka drzew" 
+            icon="🌲" 
+            href="/projects/tree-cutting"
+          />
 
-                <h2 className="text-3xl md:text-4xl font-bold text-center mb-10">
-                    Co robimy
-                </h2>
+          <ServiceBox 
+            title="Usługowe tarcie drewna i tarcica stolarska" 
+            icon="🪚"
+            href="/projects/sawmill"
+          />
 
-                <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+          <ServiceBox 
+            title="Usługi stolarskie oraz CNC" 
+            icon="🛠️"
+            href="/projects/carpentry"
+          />
 
-                    
-                    <ServiceBox 
-                        title="Wycinka drzew" 
-                        icon="🌲" 
-                        href="#realizacje" 
-                    />
-                    <ServiceBox title="Usługowe tarcie drewna" icon="🪚" />
-                    <ServiceBox title="Usługi stolarskie oraz CNC" icon="🛠️" />
-                    <ServiceBox title="Drewno kominkowe" icon="🪵" />
+          <ServiceBox 
+            title="Drewno kominkowe" 
+            icon="🪵"
+            href="/projects/firewood"
+          />
 
-                </div>
+        </div>
 
-            </div>
-        </ParallaxSection>
-    );
-
+      </div>
+    </ParallaxSection>
+  );
 }
 
 function ServiceBox({ title, icon, href }: { title: string; icon: string; href?: string }) {

@@ -1,0 +1,74 @@
+
+import ProjectGallery from "@/components/sections/ProjectGallery";
+
+export default function TreeCuttingPage() {
+  return (
+    <ProjectGallery
+      title="Wycinka drzew Warszawa i okolice"
+      description="Kompleksowe usługi wycinki drzew wraz z uprzątnięciem terenu."
+
+      items={[
+        {
+          title: "Wycinka drzewa przy zabudowie",
+          description: 
+`Realizacja przeprowadzona metodą alpinistyczną w ograniczonej przestrzeni.
+
+✔ Bezpieczne usunięcie dużego drzewa  
+✔ Precyzyjna praca przy budynku  
+✔ Zabezpieczenie terenu`,
+          image: "/trickyPlaces.jpg"
+        },
+
+        {
+          title: "Zrębkowanie gałęzi i pozostałości",
+          description:
+`Po wycince oferujemy rozdrobnienie gałęzi i odpadów drzewnych na zrębki.
+
+✔ Szybkie uprzątnięcie miejsca pracy  
+✔ Brak konieczności samodzielnej utylizacji  
+✔ Możliwość wykorzystania zrębków`,
+          image: "/woodChipper.jpg"
+        },
+
+        {
+          title: "Wywóz drewna i pozostałości",
+          description:
+`Zapewniamy transport i wywóz drewna.
+
+✔ Odbiór z posesji  
+✔ Transport własnym sprzętem  
+✔ Teren pozostawiony czysty`,
+          image: "/trailer.jpg"
+        },
+
+        {
+          title: "Frezowanie pni",
+          description:
+`Usuwamy pnie drzew metodą frezowania.
+
+✔ Usunięcie poniżej poziomu gruntu  
+✔ Gotowe pod trawnik  
+✔ Bez kopania`,
+          image: "/stumpRemoval.jpg"
+        },
+        {
+          title: "Duże drzewa",
+          description:
+`Nam nie straszne żadne wyzwania.
+
+Bezpiecznie usuniemy olbrzymie drzewa, nawet w pobliżu domów czy linii energetycznych`,
+          image: "/bigOak.jpg"
+        },
+                {
+          title: "Duże martwe drzewa",
+          description:
+`Tam gdzie inni mówią pas, wchodzimy my i wycinamy.
+
+Bezpiecznie usuniemy nawet martwe drzewa`,
+          image: "/bigPoplar.jpg"
+        }
+      ]}
+
+    />
+  );
+}

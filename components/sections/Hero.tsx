@@ -28,11 +28,11 @@ export default function Hero() {
           <div className="text-center md:text-left">
 
             <h1 className="text-4xl md:text-5xl font-bold drop-shadow-lg">
-              Wycinka drzew Warszawa
+              Wycinka drzew Warszawa i okolice
             </h1>
 
             <p className="mt-4 text-lg text-gray-200">
-              sprzedaż drewna kominkowego, usługowe tarcie drewna
+              sprzedaż drewna kominkowego, usługowe tarcie drewna, usługi CNC i stolarskie
             </p>
 
           </div>
