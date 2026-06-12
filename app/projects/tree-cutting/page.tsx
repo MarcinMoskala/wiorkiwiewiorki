@@ -29,28 +29,6 @@ export default function TreeCuttingPage() {
 ✔ Możliwość wykorzystania zrębków`,
           image: "/woodChipper.jpg"
         },
-
-        {
-          title: "Wywóz drewna i pozostałości",
-          description:
-`Zapewniamy transport i wywóz drewna.
-
-✔ Odbiór z posesji  
-✔ Transport własnym sprzętem  
-✔ Teren pozostawiony czysty`,
-          image: "/trailer.jpg"
-        },
-
-        {
-          title: "Frezowanie pni",
-          description:
-`Usuwamy pnie drzew metodą frezowania.
-
-✔ Usunięcie poniżej poziomu gruntu  
-✔ Gotowe pod trawnik  
-✔ Bez kopania`,
-          image: "/stumpRemoval.jpg"
-        },
         {
           title: "Duże drzewa",
           description:
@@ -66,6 +44,26 @@ Bezpiecznie usuniemy olbrzymie drzewa, nawet w pobliżu domów czy linii energet
 
 Bezpiecznie usuniemy nawet martwe drzewa`,
           image: "/bigPoplar.jpg"
+        },
+        {
+          title: "Frezowanie pni",
+          description:
+`Usuwamy pnie drzew metodą frezowania.
+
+✔ Usunięcie poniżej poziomu gruntu  
+✔ Gotowe pod trawnik  
+✔ Bez kopania`,
+          image: "/stumpRemoval.jpg"
+        },
+        {
+          title: "Wywóz drewna i pozostałości",
+          description:
+`Zapewniamy transport i wywóz drewna.
+
+✔ Odbiór z posesji  
+✔ Transport własnym sprzętem  
+✔ Teren pozostawiony czysty`,
+          image: "/trailer.jpg"
         }
       ]}
 
