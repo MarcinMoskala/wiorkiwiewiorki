@@ -2,78 +2,55 @@ import ProjectGallery from "@/components/sections/ProjectGallery";
 
 export default function SawmillPage() {
   return (
-    <>
-      <ProjectGallery
-        title="Usługowe tarcie drewna"
-        description="Przerób drewna na foszty oraz inne elementy – precyzyjne i szybkie realizacje."
-        video="/wood.mp4"
-        images={[
-          "/wood1.jpg",
-          "/wood2.jpg",
-          "/wood3.jpg"
-        ]}
-      />
+    <ProjectGallery
+      title="Tarcie drewna oraz sprzedaż fosztów"
+      description="usługi tarcie drewna i sprzedaż tarcicy stolarskiej."
 
-      {/* 🔥 SEKCJA FOSZTY */}
-      <section className="max-w-5xl mx-auto mt-16 px-6">
+      items={[
+        {
+          title: "Przecieranie drewna klienta trakiem z piły spalinowej",
+          description: 
+`To rozwiązanie pozwala ciąć dowolnie grube drzewa.
 
-        <h2 className="text-2xl md:text-3xl font-bold text-center mb-4">
-          Oszty! Foszty!
-        </h2>
+✔ Własne foszty  
+✔ Precyzyjne cięcie bez ryzyka zniszczenia cennego materiału  
+✔ Brak konieczności organizaowania drogiego transportu HDS`,
+          image: "/oakMilling.jpg"
+        },
 
-        <p className="text-center text-gray-600 mb-8">
-          Sprzedaż fosztów na sztuki – różne długości i grubości dostępne od ręki
-        </p>
+        {
+          title: "Zrębkowanie gałęzi i pozostałości",
+          description:
+`Po wycince oferujemy rozdrobnienie gałęzi i odpadów drzewnych na zrębki.
 
-        <div className="grid md:grid-cols-3 gap-6">
+✔ Szybkie uprzątnięcie miejsca pracy  
+✔ Brak konieczności samodzielnej utylizacji  
+✔ Możliwość wykorzystania zrębków`,
+          image: "/mapleMilling.jpg"
+        },
 
-          {/* ITEM */}
-          <div className="bg-white rounded-xl shadow overflow-hidden text-center">
-            <img src="/fost1.jpg" className="w-full h-48 object-cover" />
-            <div className="p-4">
-              <p className="font-semibold">Foszty 2m</p>
-              <p className="text-gray-600 mt-2">Grubość: 5 cm</p>
-              <p className="text-green-600 font-bold mt-3">50 zł / szt</p>
-            </div>
-          </div>
+        {
+          title: "Szerokie foszty",
+          description:
+`w ofercie mamy foszty .
 
-          {/* ITEM */}
-          <div className="bg-white rounded-xl shadow overflow-hidden text-center">
-            <img src="/fost2.jpg" className="w-full h-48 object-cover" />
-            <div className="p-4">
-              <p className="font-semibold">Foszty 3m</p>
-              <p className="text-gray-600 mt-2">Grubość: 6 cm</p>
-              <p className="text-green-600 font-bold mt-3">70 zł / szt</p>
-            </div>
-          </div>
+✔ Odbiór z posesji  
+✔ Transport własnym sprzętem  
+✔ Teren pozostawiony czysty`,
+          image: "/oakBoard.jpg"
+        },
 
-          {/* ITEM */}
-          <div className="bg-white rounded-xl shadow overflow-hidden text-center">
-            <img src="/fost3.jpg" className="w-full h-48 object-cover" />
-            <div className="p-4">
-              <p className="font-semibold">Foszty 4m</p>
-              <p className="text-gray-600 mt-2">Grubość: 8 cm</p>
-              <p className="text-green-600 font-bold mt-3">100 zł / szt</p>
-            </div>
-          </div>
+        {
+          title: "Sprzedaż fosztów",
+          description:
+`U nas nic się nie marnuje.
 
-        </div>
+Niektóre drzewa z wycinek spokonie nadają się do wykorzystania w celach hobbistycznych i nie tylko.
+w naszej ofercie można znaleźć większość gatunków krajowych drzew zapraszamy do kontaktu telefonicznego w celu zapoznania się z aktualną ofertą`,
+          image: "/boards.jpg"
+        }
+      ]}
 
-        {/* 🔥 CTA */}
-        <div className="text-center mt-12">
-          <p className="text-lg font-semibold mb-4">
-            Zamów foszty lub zapytaj o dostępność
-          </p>
-
-          <a
-            href="tel:+48602552525"
-            className="text-2xl font-bold text-green-600 hover:text-green-500 transition"
-          >
-            📞 602 552 525
-          </a>
-        </div>
-
-      </section>
-    </>
+    />
   );
 }
