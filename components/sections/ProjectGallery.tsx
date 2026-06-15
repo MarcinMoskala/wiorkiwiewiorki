@@ -75,7 +75,7 @@ export default function ProjectGallery({
 
                         {/* HEADER */}
                         <div className="text-center mb-16">
-                            <h1 className="text-3xl md:text-4xl font-bold">
+                            <h1 className="text-3xl md:text-4xl font-bold text-black">
                                 {title}
                             </h1>
 
@@ -106,7 +106,7 @@ export default function ProjectGallery({
 
                                     {/* TEXT */}
                                     <div>
-                                        <h3 className="text-2xl font-bold mb-4">
+                                        <h3 className="text-2xl font-bold mb-4 text-black">
                                             {item.title}
                                         </h3>
 

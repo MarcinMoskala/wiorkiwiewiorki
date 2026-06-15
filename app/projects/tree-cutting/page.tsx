@@ -4,8 +4,8 @@ import ProjectGallery from "@/components/sections/ProjectGallery";
 export default function TreeCuttingPage() {
   return (
     <ProjectGallery
-      title="Wycinka drzew Warszawa i okolice"
-      description="Kompleksowe usługi wycinki drzew wraz z uprzątnięciem terenu."
+      title="Wycinka drzew Warszawa – profesjonalna wycinka i frezowanie pni"
+      description="Oferujemy profesjonalną wycinkę drzew w Warszawie i okolicach. Bezpieczne usuwanie drzew, frezowanie pni, zrębkowanie gałęzi i wywóz drewna. Szybka realizacja i darmowa wycena."
 
       items={[
         {
