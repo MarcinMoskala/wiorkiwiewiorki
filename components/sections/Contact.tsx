@@ -5,7 +5,8 @@ export default function Contact() {
     <ParallaxSection
       image="/paralax.jpg"
       speed={0.3}
-      className="h-[180%] top-60 bg-bottom"
+      mobileSpeed={0.1}
+      className="bg-bottom"
     >
       <div className="flex flex-col items-center px-6 py-16">
 

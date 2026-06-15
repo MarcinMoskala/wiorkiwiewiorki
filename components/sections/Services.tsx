@@ -7,7 +7,8 @@ export default function Services() {
     <ParallaxSection
       image="/paralax.jpg"
       speed={0.3}
-      className="min-h-[100vh] bg-center md:bg-center"
+      mobileSpeed={0.12}
+      className="bg-center"
     >
       <div className="py-24 md:py-32 px-6 max-w-6xl mx-auto">
 

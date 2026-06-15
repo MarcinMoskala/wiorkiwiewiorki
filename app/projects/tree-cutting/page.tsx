@@ -1,5 +1,19 @@
-
+import type { Metadata } from "next";
 import ProjectGallery from "@/components/sections/ProjectGallery";
+import { createPageMetadata } from "@/app/seo";
+
+export const metadata: Metadata = createPageMetadata({
+  title: "Wycinka drzew Warszawa – frezowanie pni i zrębkowanie",
+  description:
+    "Bezpieczna wycinka drzew w Warszawie i okolicach: metoda alpinistyczna, usuwanie trudnych drzew, frezowanie pni, zrębkowanie gałęzi i wywóz drewna.",
+  path: "/projects/tree-cutting",
+  image: "/trickyPlaces.jpg",
+  keywords: [
+    "wycinka drzew metodą alpinistyczną",
+    "usuwanie drzew Warszawa",
+    "wywóz drewna Warszawa",
+  ],
+});
 
 export default function TreeCuttingPage() {
   return (

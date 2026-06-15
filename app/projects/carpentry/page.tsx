@@ -1,5 +1,20 @@
+import type { Metadata } from "next";
 import ProjectGallery from "@/components/sections/ProjectGallery";
+import { createPageMetadata } from "@/app/seo";
 
+export const metadata: Metadata = createPageMetadata({
+    title: "Usługi stolarskie i CNC Warszawa – meble, reliefy, stoły",
+    description:
+        "Usługi stolarskie i CNC w Warszawie: reliefy na zamówienie, panele dekoracyjne, stoły z żywicą epoksydową oraz meble z montażem u klienta.",
+    path: "/projects/carpentry",
+    image: "/epoxyResin.jpg",
+    keywords: [
+        "usługi CNC Warszawa",
+        "usługi stolarskie Warszawa",
+        "stoły z żywicą epoksydową",
+        "reliefy drewniane",
+    ],
+});
 
 export default function CarpentryPage() {
     return (

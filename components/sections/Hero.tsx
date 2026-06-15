@@ -8,7 +8,8 @@ export default function Hero() {
     <ParallaxSection
       image="/paralax.jpg"
       speed={0.3}
-      className="h-[125%] bg-top"
+      mobileSpeed={0.12}
+      className="bg-top"
     >
       <div className="min-h-[40vh] md:min-h-[27vh] flex items-center justify-center px-6 py-8">
 

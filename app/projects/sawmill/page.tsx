@@ -1,4 +1,20 @@
+import type { Metadata } from "next";
 import ProjectGallery from "@/components/sections/ProjectGallery";
+import { createPageMetadata } from "@/app/seo";
+
+export const metadata: Metadata = createPageMetadata({
+    title: "Tarcie drewna Warszawa – foszty i tarcica stolarska",
+    description:
+        "Usługowe tarcie drewna w Warszawie i okolicach, przecieranie pni trakiem spalinowym, sprzedaż szerokich fosztów oraz tarcicy stolarskiej z transportem.",
+    path: "/projects/sawmill",
+    image: "/oakMilling.jpg",
+    keywords: [
+        "tarcie drewna Warszawa",
+        "przecieranie drewna",
+        "foszty Warszawa",
+        "tarcica stolarska",
+    ],
+});
 
 export default function SawmillPage() {
     return (
