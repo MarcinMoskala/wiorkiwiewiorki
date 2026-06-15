@@ -100,7 +100,7 @@ export default function ProjectGallery({
                                             src={item.image}
                                             alt={item.title}
                                             onClick={() => setSelectedImage(item.image)}
-                                            className="w-full h-[320px] object-cover hover:scale-105 transition duration-500 cursor-pointer"
+                                            className="w-full h-[320px] object-contain md:object-cover hover:scale-105 transition duration-500 cursor-pointer"
                                         />
                                     </div>
 

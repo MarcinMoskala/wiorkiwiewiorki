@@ -10,7 +10,7 @@ export default function Hero() {
       speed={0.3}
       className="h-[125%] bg-top"
     >
-      <div className="h-[27vh] flex items-center justify-center px-6">
+      <div className="min-h-[40vh] md:min-h-[27vh] flex items-center justify-center px-6 py-8">
 
         {/* 🔥 GŁÓWNY UKŁAD */}
         <div className="flex flex-col md:flex-row items-center gap-6">

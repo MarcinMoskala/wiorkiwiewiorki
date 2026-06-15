@@ -7,9 +7,9 @@ export default function Services() {
     <ParallaxSection
       image="/paralax.jpg"
       speed={0.3}
-      className="h-[190%] bg-center"
+      className="min-h-[100vh] bg-center md:bg-center"
     >
-      <div className="min-h-[70vh] flex flex-col justify-center px-6 max-w-6xl mx-auto">
+      <div className="py-24 md:py-32 px-6 max-w-6xl mx-auto">
 
         <h2 className="text-3xl md:text-4xl font-bold text-center mb-10">
           Co robimy
